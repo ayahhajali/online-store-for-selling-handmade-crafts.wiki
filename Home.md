@@ -27,6 +27,7 @@ Welcome to the online-store-for-selling-handmade-crafts wiki!
 
 
         202110782@students.asu.edu.jo
+
         202111057@students.asu.edu.jo
 
 
@@ -109,7 +110,6 @@ Welcome to the online-store-for-selling-handmade-crafts wiki!
 
 
        5.3.1.  The website shall have a  secure access  and safe for the customer's information
-
 
        5.3.2.  The website shall have a detection for spam accounts which shall be removed immediately
 
