@@ -67,9 +67,13 @@ Welcome to the online-store-for-selling-handmade-crafts wiki!
 
 
        3.2.1.  the business owner shall display their products on the website
+
        3.2.2.  the customer shall  access the website and move swiftly  through the pages
+
        3.2.3.  the customer shall choose what they want to purchase and add it to the shopping cart
+
        3.2.4.  the customer shall add their personal information so that the product can be shipped to them 
+
        3.2.5.  the the business owner shall package their order and prepare them for shipping
 
 4. EXTERNAL INTERFACE REQUIREMENTS
