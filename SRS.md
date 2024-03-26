@@ -6,37 +6,37 @@ and is for everybody and The purpose of this website is to help people with smal
 
 ## FUNCTIONAL REQUIREMENTS
 
- 1.  the business owner shall display their products on the website
- 2.  the customer shall  access the website and move swiftly  through the pages
- 3.  the customer shall choose what they want to purchase and add it to the shopping cart
- 4.  the customer shall add their personal information so that the product can be shipped to them 
- 5.  the the business owner shall package their order and prepare them for shipping 
+ 1.  the business owner shall display their products on the website.
+ 2.  the customer shall  access the website and move swiftly  through the pages.
+ 3.  the customer shall choose what they want to purchase and add it to the shopping cart.
+ 4.  the customer shall add their personal information so that the product can be shipped to them. 
+ 5.  the the business owner shall package their order and prepare them for shipping. 
 
 
 ## QUALITY ATTRIBUTIES
 
- 1. the website shall have a diverse accessibility on multiple devices, including desktop and mobile and increased usability
- 2. The website shall have a fast response time and a swift moving through pages
- 3. The website shall have a clear and concise presentation of information for potential clients
- 4. the website shall offer the best quality visual presentation for the products
- 5. The website shall have a  secure access  and safe for the customer's information
- 6. The website shall have a detection for spam accounts which shall be removed immediately
+ 1. the website shall have a diverse accessibility on multiple devices, including desktop and mobile and increased usability.
+ 2. The website shall have a fast response time and a swift moving through pages.
+ 3. The website shall have a clear and concise presentation of information for potential clients.
+ 4. the website shall offer the best quality visual presentation for the products.
+ 5. The website shall have a  secure access  and safe for the customer's information.
+ 6. The website shall have a detection for spam accounts which shall be removed immediately.
  
 ## CONSTRAINTS
 
 1. Availability and variety of handmade crafts.
 2. Secure payment for the purchases.
 3. Existing technical expertise for managing the online store.
-4. the craft's price should be kept within a specified budget
+4. the craft's price should be kept within a specified budget.
 
 ## ACTORS/ROLES
 
- * business owner : a freelance looking to sell their hand-made crafts and to share their products and ideas
- * customer : a person who is interested in buying hand-made crafts 
+ * business owner : a freelance looking to sell their hand-made crafts and to share their products and ideas.
+ * customer : a person who is interested in buying hand-made crafts. 
 
 ## ASSUMPTIONS
 
-
-
+1. Target Audience Customers interested in purchasing unique, handmade crafts.
+2. Users are familiar with basic web browsing and online shopping. 
 
 
