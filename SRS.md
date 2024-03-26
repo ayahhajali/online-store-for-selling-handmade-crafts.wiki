@@ -19,7 +19,11 @@ and is for everybody and The purpose of this website is to help people with smal
 
 ## QUALITY ATTRIBUTIES
 
+## CONSTRAINTS
 
+## ACTORS/ROLES
+
+## ASSUMPTIONS
 
 
 
