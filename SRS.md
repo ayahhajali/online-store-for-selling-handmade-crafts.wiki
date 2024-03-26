@@ -24,6 +24,10 @@ and is for everybody and The purpose of this website is to help people with smal
  
 ## CONSTRAINTS
 
+1. Availability and variety of handmade crafts.
+2. Secure payment for the purchases.
+3. Existing technical expertise for managing the online store.
+4. the craft's price should be kept within a specified budget
 
 ## ACTORS/ROLES
 
