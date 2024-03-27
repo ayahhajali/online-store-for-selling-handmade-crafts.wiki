@@ -10,7 +10,7 @@ and is for everybody and The purpose of this website is to help people with smal
  2.  the customer shall  access the website and move swiftly  through the pages.
  3.  the customer shall choose what they want to purchase and add it to the shopping cart.
  4.  the customer shall add their personal information so that the product can be shipped to them. 
- 5.  the the business owner shall package their order and prepare them for shipping. 
+ 5.  the website shall insure a safe payment for the customer 
 
 
 ## QUALITY ATTRIBUTIES
