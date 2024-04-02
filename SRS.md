@@ -39,4 +39,7 @@ and is for everybody and The purpose of this website is to help people with smal
 1. Target Audience are the customers interested in purchasing unique, handmade crafts.
 2. Users are familiar with basic web browsing and online shopping. 
 
+## CONTEXT
+
+
 
