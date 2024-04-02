@@ -44,7 +44,7 @@ and is for everybody and The purpose of this website is to help people with smal
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/contextttttttttttttt.PNG)
 
 ## USE CASE
-![Screenshot 2024-04-03 020423](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/assets/163287357/0af1a4e9-8816-408d-a5c4-c69693a3b118)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/assets/163287357/0af1a4e9-8816-408d-a5c4-c69693a3b118)
 
 
 
