@@ -6,7 +6,7 @@ and is for everybody and The purpose of this website is to help people with smal
 
 ## FUNCTIONAL REQUIREMENTS
 
- 1.  the business owner shall display their products on the website.
+ 1.  the crafters shall display their products on the website.
  2.  the customer shall  access the website and move swiftly  through the pages.
  3.  the customer shall choose what they want to purchase and add it to the shopping cart.
  4.  the customer shall add their personal information so that the product can be shipped to them. 
@@ -31,7 +31,7 @@ and is for everybody and The purpose of this website is to help people with smal
 
 ## ACTORS/ROLES
 
- * business owner : a freelance looking to sell their hand-made crafts and to share their products and ideas.
+ * crafters : a freelance looking to sell their hand-made crafts and to share their products and ideas.
  * customer : a person who is interested in buying hand-made crafts. 
 
 ## ASSUMPTIONS
