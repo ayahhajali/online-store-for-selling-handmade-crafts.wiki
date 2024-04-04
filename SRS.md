@@ -21,8 +21,7 @@ and is for everybody and The purpose of this website is to help people with smal
 ## USE CASE
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/usecaseeeeee.PNG)
 
-|col1|
---|--
+
 ## FUNCTIONAL REQUIREMENTS
 
  1.  the crafters shall display their products on the website.
