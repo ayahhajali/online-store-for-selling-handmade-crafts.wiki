@@ -4,6 +4,25 @@ The purpose of this document is to build an online system for people to share th
 This project is for people who have a passion for creating crafts and those who enjoy buying handmade products , the website isn't age restricted
 and is for everybody and The purpose of this website is to help people with small businesses to share their products and ideas and to create a convenient and easy-to-use platform for users who are interested in these products.
 
+
+## ACTORS/ROLES
+
+ * crafters : a freelance looking to sell their hand-made crafts and to share their products and ideas.
+ * customer : a person who is interested in buying hand-made crafts. 
+
+
+
+## CONTEXT
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/context2.PNG)
+
+
+
+## USE CASE
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/usecaseeeeee.PNG)
+
+
+
 ## FUNCTIONAL REQUIREMENTS
 
  1.  the crafters shall display their products on the website.
@@ -29,22 +48,12 @@ and is for everybody and The purpose of this website is to help people with smal
 3. Existing technical expertise for managing the online store.
 4. the craft's price should be kept within a specified budget.
 
-## ACTORS/ROLES
-
- * crafters : a freelance looking to sell their hand-made crafts and to share their products and ideas.
- * customer : a person who is interested in buying hand-made crafts. 
 
 ## ASSUMPTIONS
 
 1. Target Audience are the customers interested in purchasing unique, handmade crafts.
 2. Users are familiar with basic web browsing and online shopping. 
 
-## CONTEXT
-
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/context2.PNG)
-
-## USE CASE
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/usecaseeeeee.PNG)
 
 
 
