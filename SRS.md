@@ -22,7 +22,7 @@ and is for everybody and The purpose of this website is to help people with smal
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/usecaseeeeee.PNG)
 
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Use%20case.docx)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/use%20caseee.PNG)
 
 ## FUNCTIONAL REQUIREMENTS
 
