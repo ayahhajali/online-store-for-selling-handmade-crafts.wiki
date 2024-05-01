@@ -7,3 +7,8 @@ The purpose of this document is to build an online system so that people can  sh
 ### SCOPE
 
 The purpose of this website  is to help people with small businesses to share their products and ideas and to create a convenient and easy-to-use platform for users who are interested in these products. 
+
+## SYSTEM ARCHITECTURE
+
+## DESIGN PATTERNS
+
