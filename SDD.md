@@ -10,5 +10,5 @@ The purpose of this website  is to help people with small businesses to share th
 
 ## SYSTEM ARCHITECTURE
 
-## DESIGN PATTERNS
+## DESIGN PATTERNS AND PRINCIBLES
 
