@@ -37,14 +37,16 @@ As the adapter pattern allows incompatible interfaces to work together.
 #### SOLID PRINCIBLES APPLIED:
 
 * Single Responsibility Principle :
+This principle is shown as focusing on one core function like selling your crafts, Don't try to cram a blog, forum, or unrelated products onto the same site.
+ 
 
 * Open/Closed Principle:
+The principle is used for designing the website for easy additions , New product categories, variations, or payment methods shouldn't require a complete website overhaul.
 
-* Liskov Substitution Principle:
 
 * Interface Segregation Principle:
+This principle is useful for catering  to different customer needs , by offering simplified views for quick purchases and detailed information for those who want to learn more about your craft.
 
-* Dependency Inversion Principle: 
 #### CLASS DIAGRAM
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Classssssssssss.PNG)
