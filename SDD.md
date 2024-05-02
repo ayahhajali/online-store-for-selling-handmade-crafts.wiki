@@ -27,6 +27,8 @@ As the observer pattern stablishes a one-to-many relationship where an object  c
 
 
 * Adapter Pattern:
+This pattern is useful when integrating third-party services like a payment gateway or a shipping API that doesn't perfectly match your system's needs.
+As the adapter pattern allows incompatible interfaces to work together.
 
 
 
