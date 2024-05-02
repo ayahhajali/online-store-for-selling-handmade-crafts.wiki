@@ -21,7 +21,15 @@ The purpose of this website  is to help people with small businesses to share th
 
 ### SOLID PRINCIBLES APPLIED:
 
- 
+* Single Responsibility Principle :
+
+* Open/Closed Principle:
+
+* Liskov Substitution Principle:
+
+* Interface Segregation Principle:
+
+* Dependency Inversion Principle: 
 #### CLASS DIAGRAM
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Classssssssssss.PNG)
