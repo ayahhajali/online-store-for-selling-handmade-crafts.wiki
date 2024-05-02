@@ -18,8 +18,8 @@ The purpose of this website  is to help people with small businesses to share th
 #### SEQUENCE DIAGRAM
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequence2.PNG)
 
-#### DESIGN PATTERNS 
+#### DESIGN PATTERNS THAT WERE USED 
 
-* Observer Pattern:
+* Observer Pattern: 
 
 * Adapter Pattern:
