@@ -19,9 +19,9 @@ The purpose of this website  is to help people with small businesses to share th
 * Adapter Pattern:
 
 
-### PRINCIBLES:
+## PRINCIBLES:
 
-## SOLID PRINCIBLES APPLIED:
+### SOLID PRINCIBLES APPLIED:
 
 * Single Responsibility Principle :
 
