@@ -12,16 +12,16 @@ The purpose of this website  is to help people with small businesses to share th
 
 ## DESIGN PATTERNS AND PRINCIBLES
 
-### DESIGN PATTERNS THAT WERE USED :
+### DESIGN PATTERNS  :
 
 * Observer Pattern: 
 
 * Adapter Pattern:
 
 
-## PRINCIBLES:
+### PRINCIBLES:
 
-### SOLID PRINCIBLES APPLIED:
+#### SOLID PRINCIBLES APPLIED:
 
 * Single Responsibility Principle :
 
