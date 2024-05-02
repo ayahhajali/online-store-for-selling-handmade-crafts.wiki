@@ -12,3 +12,7 @@ The purpose of this website  is to help people with small businesses to share th
 
 ## DESIGN PATTERNS AND PRINCIBLES
 
+### CLASS DIAGRAM
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Classssssssssss.PNG)
+
+### SEQUENCE DIAGRAM
