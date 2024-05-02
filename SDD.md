@@ -16,3 +16,4 @@ The purpose of this website  is to help people with small businesses to share th
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Classssssssssss.PNG)
 
 ### SEQUENCE DIAGRAM
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequenceeeeeeeeee.PNG)
