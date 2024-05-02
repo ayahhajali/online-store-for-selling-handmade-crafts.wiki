@@ -12,14 +12,14 @@ The purpose of this website  is to help people with small businesses to share th
 
 ## DESIGN PATTERNS AND PRINCIBLES
 
-### DESIGN PATTERNS THAT WERE USED 
+### DESIGN PATTERNS THAT WERE USED :
 
 * Observer Pattern: 
 
 * Adapter Pattern:
 
 
-### SOLID PRINCIBLES APPLIED
+### SOLID PRINCIBLES APPLIED:
 
  
 #### CLASS DIAGRAM
