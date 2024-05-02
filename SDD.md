@@ -21,8 +21,13 @@ The purpose of this website  is to help people with small businesses to share th
 ### DESIGN PATTERNS  :
 
 * Observer Pattern: 
+This pattern is used for sending notifications to customers about order updates, new product releases, or promotions.
+As the observer pattern stablishes a one-to-many relationship where an object  can notify multiple dependent objects about changes in its state. 
+
+
 
 * Adapter Pattern:
+
 
 
 ### PRINCIBLES:
