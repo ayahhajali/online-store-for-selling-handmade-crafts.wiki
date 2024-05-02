@@ -49,7 +49,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 #### CLASS DIAGRAM
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/Classssssssssss.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
 
 #### SEQUENCE DIAGRAM
 
