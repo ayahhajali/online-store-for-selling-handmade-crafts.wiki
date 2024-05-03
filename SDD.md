@@ -38,6 +38,8 @@ The purpose of this website  is to help people with small businesses to share th
 
 #### INTERACTIONS
 
+
+
 #### OVERVIEW
 
 ## DESIGN PATTERNS AND PRINCIBLES
