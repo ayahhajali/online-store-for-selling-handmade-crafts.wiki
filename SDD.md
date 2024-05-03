@@ -49,7 +49,19 @@ The purpose of this website  is to help people with small businesses to share th
 *   Business Logic-API Interaction: The business logic module processes the request and generates a response, The API receives this response and sends it back to the frontend.
  
 *   API-Frontend Interaction: The API delivers the response from the business logic layer to the frontend, which updates the user interface accordingly.
+
+
 #### OVERVIEW
+
+1.  User interacts with the frontend.
+2.  Frontend sends a request to the API.
+3.  API translates the request and sends it to the appropriate business logic module.
+4.  Business logic module interacts with the database to process the request.
+5.  Business logic module sends a response back to the API.
+6.  API delivers the response to the frontend.
+7.  Frontend updates the user interface based on the response.
+
+
 
 ## DESIGN PATTERNS AND PRINCIBLES
 
