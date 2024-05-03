@@ -12,13 +12,13 @@ The purpose of this website  is to help people with small businesses to share th
 
 
 #### COMPONENETS
-1- Frontend: This is the user interface (UI) that the crafters and customers interact with. It's built  HTML, CSS, and Javascript.
+1. Frontend: This is the user interface (UI) that the crafters and customers interact with. It's built  HTML, CSS, and Javascript.
 
 
-2- API Layer: This layer acts as a translator between the user interface and the backend services.
+2. API Layer: This layer acts as a translator between the user interface and the backend services.
 
 
-3- Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
+3. Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
 
   *  Product Management: Manages product information like adding new crafts, editing details, setting prices, and tracking inventory.
 
@@ -32,7 +32,7 @@ The purpose of this website  is to help people with small businesses to share th
   *  Security: Implements security measures like user authentication, authorization, and secure data storage to protect user information.
 
 
-4- Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
+4. Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
 
 
 
