@@ -53,5 +53,5 @@ This principle is useful for catering  to different customer needs , by offering
 
 #### SEQUENCE DIAGRAM
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequence2.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
 
