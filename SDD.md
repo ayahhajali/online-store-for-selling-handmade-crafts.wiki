@@ -20,16 +20,16 @@ The purpose of this website  is to help people with small businesses to share th
 
 3. Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
 
-  *  Product Management: Manages product information like adding new crafts, editing details, setting prices, and tracking inventory.
+      *  Product Management: Manages product information like adding new crafts, editing details, setting prices, and tracking inventory.
 
-  *  User Management: Handles user registration, login, and profile management for both buyers and sellers.
+      *  User Management: Handles user registration, login, and profile management for both buyers and sellers.
 
-  *  Order Processing: Takes care of order placement, integrating with a payment gateway for secure transactions, and sending order notifications to 
+      *  Order Processing: Takes care of order placement, integrating with a payment gateway for secure transactions, and sending order notifications to 
        buyers and sellers.
 
-  *  Search and Filtering: Enables users to search for products based on categories, price range, or seller.
+      *  Search and Filtering: Enables users to search for products based on categories, price range, or seller.
 
-  *  Security: Implements security measures like user authentication, authorization, and secure data storage to protect user information.
+      *  Security: Implements security measures like user authentication, authorization, and secure data storage to protect user information.
 
 
 4. Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
