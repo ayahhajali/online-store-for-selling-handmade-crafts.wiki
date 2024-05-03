@@ -12,13 +12,13 @@ The purpose of this website  is to help people with small businesses to share th
 
 
 #### COMPONENETS
-*. Frontend: This is the user interface (UI) that the crafters and customers interact with. It's built  HTML, CSS, and Javascript.
+*  Frontend: This is the user interface (UI) that the crafters and customers interact with. It's built  HTML, CSS, and Javascript.
 
 
-*. API Layer: This layer acts as a translator between the user interface and the backend services.
+*  API Layer: This layer acts as a translator between the user interface and the backend services.
 
 
-*. Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
+*  Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
 
       *  Product Management: Manages product information like adding new crafts, editing details, setting prices, and tracking inventory.
 
@@ -32,23 +32,23 @@ The purpose of this website  is to help people with small businesses to share th
       *  Security: Implements security measures like user authentication, authorization, and secure data storage to protect user information.
 
 
-*. Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
+*   Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
 
 
 
 #### INTERACTIONS
 
-*. User Interaction: Customers browse products, filter results, add items to cart, initiate checkout. Crafters manage their inventory, add new products, and fulfill orders.
+*  User Interaction: Customers browse products, filter results, add items to cart, initiate checkout. Crafters manage their inventory, add new products, and fulfill orders.
 
-*. Frontend-API Interaction: The user interface communicates with the API layer. When a user performs an action (e.g., searching for crafts), the frontend sends a request to the API.
+*   Frontend-API Interaction: The user interface communicates with the API layer. When a user performs an action (e.g., searching for crafts), the frontend sends a request to the API.
 
-*. API-Business Logic Interaction: The API translates the user request and sends it to the appropriate business logic module.
+*   API-Business Logic Interaction: The API translates the user request and sends it to the appropriate business logic module.
 
-*.Business Logic-Database Interaction: The business logic module interacts with the database to perform the requested action.
+*   Business Logic-Database Interaction: The business logic module interacts with the database to perform the requested action.
 
-*. Business Logic-API Interaction: The business logic module processes the request and generates a response, The API receives this response and sends it back to the frontend.
+*   Business Logic-API Interaction: The business logic module processes the request and generates a response, The API receives this response and sends it back to the frontend.
  
-*. API-Frontend Interaction: The API delivers the response from the business logic layer to the frontend, which updates the user interface accordingly.
+*   API-Frontend Interaction: The API delivers the response from the business logic layer to the frontend, which updates the user interface accordingly.
 #### OVERVIEW
 
 ## DESIGN PATTERNS AND PRINCIBLES
