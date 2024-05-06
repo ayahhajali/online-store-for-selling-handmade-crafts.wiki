@@ -38,6 +38,10 @@ The purpose of this website  is to help people with small businesses to share th
 
 #### INTERACTIONS
 
+#### SEQUENCE DIAGRAM
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
+
 *  User Interaction: Customers browse products, filter results, add items to cart, initiate checkout. Crafters manage their inventory, add new products, and fulfill orders.
 
 *   Frontend-API Interaction: The user interface communicates with the API layer. When a user performs an action (e.g., searching for crafts), the frontend sends a request to the API.
@@ -52,6 +56,9 @@ The purpose of this website  is to help people with small businesses to share th
 
 
 #### OVERVIEW
+#### CLASS DIAGRAM
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
 
 1.   User interacts with the frontend.
 2.   Frontend sends a request to the API.
@@ -93,12 +100,4 @@ The principle is used for designing the website for easy additions , New product
 
 * Interface Segregation Principle:
 This principle is useful for catering  to different customer needs , by offering simplified views for quick purchases and detailed information for those who want to learn more about your craft.
-
-#### CLASS DIAGRAM
-
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
-
-#### SEQUENCE DIAGRAM
-
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
 
