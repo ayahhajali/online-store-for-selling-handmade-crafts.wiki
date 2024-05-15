@@ -137,7 +137,7 @@ This principle is useful for catering  to different customer needs , by offering
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
 
 
-### Order Confirmed successfully :
+### Order Confirmed  :
 
 
 #### The order has been placed successfully   
