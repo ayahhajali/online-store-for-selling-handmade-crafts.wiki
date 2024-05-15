@@ -145,7 +145,6 @@ This principle is useful for catering  to different customer needs , by offering
      order tracking and communication
 
 * Community & Brand-Building Services:
-
       About Us page, Customer reviews
 
 * Product & Presentation Services:
