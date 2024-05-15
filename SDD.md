@@ -109,21 +109,22 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### The website's home page :
 
-#### You are able to browse the website swiftly and check out the products
+#### The customer is  able to browse the website swiftly and check out the products , if they are interested in a product they can just click on it to view it's details.
+
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
 
 
 ### Details of the product  :
 
-#### The customer is able to examine the details of the desired product , and contact crafter for additional info .
+#### The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
 
 
 ### A Look into Cart  : 
 
-#### After deciding to purchase  the product add it to the cart
+#### After deciding to purchase  the product add it to the cart then procced to click the "CHECKOUT" button.
  
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
@@ -131,7 +132,7 @@ This principle is useful for catering  to different customer needs , by offering
 ### The order's confirmation process  :
 
 
-#### To continue with the process the customer shall add their personal details and select their desired payment method
+#### To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
@@ -140,7 +141,7 @@ This principle is useful for catering  to different customer needs , by offering
 ### Order Confirmed  :
 
 
-#### The order has been placed successfully   
+#### The order has been placed successfully   , the customer can go back to the home page by clicking "return to home page " button.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
