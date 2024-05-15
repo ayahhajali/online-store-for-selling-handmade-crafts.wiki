@@ -115,15 +115,15 @@ This principle is useful for catering  to different customer needs , by offering
 ### External libraries 
 
 #### shipping & returns
-    * Consider flat-rate shipping for smaller crafts.
-    * use eco-friendly shipping options.
+    ##### Consider flat-rate shipping for smaller crafts.
+    ##### use eco-friendly shipping options.
 #### order processing 
-     * Integrating with craft management apps.
+     ##### Integrating with craft management apps.
 #### search & filtering
-     * Search Functionality 
-     * Focus on filtering by material, technique, or customization options
+     ##### Search Functionality 
+     ##### Focus on filtering by material, technique, or customization options
 #### payment processing
-     * Prioritize options with strong fraud protection: Since handmade items can be more valuable, consider gateways like Stripe with robust fraud  prevention  measures. 
+     ##### Prioritize options with strong fraud protection: Since handmade items can be more valuable, consider gateways like Stripe with robust fraud  prevention  measures. 
     
   
 ### Services
