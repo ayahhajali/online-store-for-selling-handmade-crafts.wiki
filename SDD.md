@@ -111,3 +111,10 @@ This principle is useful for catering  to different customer needs , by offering
 
 
 ## DEPENDENCIES
+
+### external libraries 
+
+#### * shipping & returns
+#### * order processing 
+#### * search & filtering
+#### * payment processing
