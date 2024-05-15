@@ -114,7 +114,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### External libraries 
 
-#### shipping & returns
+  1. shipping & returns
      Consider flat-rate shipping for smaller crafts.
      use eco-friendly shipping options.
 #### order processing 
