@@ -151,7 +151,6 @@ This principle is useful for catering  to different customer needs , by offering
 
       Customer reviews
 
-
 * Product & Presentation Services:
       High-quality product listings
 
