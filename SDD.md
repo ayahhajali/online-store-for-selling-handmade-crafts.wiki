@@ -12,27 +12,6 @@ The purpose of this website  is to help people with small businesses to share th
 
 
 #### COMPONENETS
-*  Frontend: This is the user interface (UI) that the crafters and customers interact with. It's built  HTML, CSS, and Javascript.
-
-
-*  API Layer: This layer acts as a translator between the user interface and the backend services.
-
-
-*  Business Logic Layer: This is the heart of the system, handling core functionalities. It consists of various modules:
-
-      *  Product Management: Manages product information like adding new crafts, editing details, setting prices, and tracking inventory.
-
-      *  User Management: Handles user registration, login, and profile management for both buyers and sellers.
-
-      *  Order Processing: Takes care of order placement, integrating with a payment gateway for secure transactions, and sending order notifications to 
-       buyers and sellers.
-
-      *  Search and Filtering: Enables users to search for products based on categories, price range, or seller.
-
-      *  Security: Implements security measures like user authentication, authorization, and secure data storage to protect user information.
-
-
-*   Database: This layer stores all crucial website data like :User information (name, email, address),Product details (description, photos, price, stock),Order information (items purchased, customer details, order status)
 
 
 
@@ -42,17 +21,7 @@ The purpose of this website  is to help people with small businesses to share th
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
 
-*  User Interaction: Customers browse products, filter results, add items to cart, initiate checkout. Crafters manage their inventory, add new products, and fulfill orders.
 
-*   Frontend-API Interaction: The user interface communicates with the API layer. When a user performs an action (e.g., searching for crafts), the frontend sends a request to the API.
-
-*   API-Business Logic Interaction: The API translates the user request and sends it to the appropriate business logic module.
-
-*   Business Logic-Database Interaction: The business logic module interacts with the database to perform the requested action.
-
-*   Business Logic-API Interaction: The business logic module processes the request and generates a response, The API receives this response and sends it back to the frontend.
- 
-*   API-Frontend Interaction: The API delivers the response from the business logic layer to the frontend, which updates the user interface accordingly.
 
 
 #### OVERVIEW
@@ -60,13 +29,7 @@ The purpose of this website  is to help people with small businesses to share th
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
 
-1.   User interacts with the frontend.
-2.   Frontend sends a request to the API.
-3.   API translates the request and sends it to the appropriate business logic module.
-4.   Business logic module interacts with the database to process the request.
-5.   Business logic module sends a response back to the API.
-6.   API delivers the response to the frontend.
-7.   Frontend updates the user interface based on the response.
+
 
 
 
@@ -141,7 +104,7 @@ This principle is useful for catering  to different customer needs , by offering
 ### Order Confirmed  :
 
 
-#### The order has been placed successfully   , the customer can go back to the home page by clicking "return to home page " button.
+#### The order has been placed successfully  , the customer can go back to the home page by clicking "return to home page " button.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
