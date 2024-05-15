@@ -72,7 +72,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### The website's home page :
 
-#### The customer is  able to browse the website swiftly and check out the products , if they are interested in a product they can just click on it to view it's details.
+#### The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
