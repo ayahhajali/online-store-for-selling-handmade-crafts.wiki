@@ -139,24 +139,18 @@ This principle is useful for catering  to different customer needs , by offering
 
 * Customer Service & Communication Services:
 
-
-
      Live chat support
-
 
      order tracking and communication
 
 * Community & Brand-Building Services:
 
-
       About Us page
-
 
       Customer reviews
 
 
 * Product & Presentation Services:
-
 
       High-quality product listings
 
