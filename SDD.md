@@ -114,7 +114,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### external libraries 
 
- * shipping & returns
-#### * order processing 
-#### * search & filtering
-#### * payment processing
+* shipping & returns
+* order processing 
+* search & filtering
+* payment processing
