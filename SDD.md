@@ -124,7 +124,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### A Look into Cart  : 
 
-#### After deciding to purchase  the product add it to the cart then procced to click the "CheckOut" button.
+#### After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
  
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
