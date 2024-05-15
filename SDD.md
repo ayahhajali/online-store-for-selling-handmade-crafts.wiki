@@ -109,4 +109,5 @@ This principle is useful for catering  to different customer needs , by offering
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
 ![]()
