@@ -107,28 +107,28 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### WIREFRAME 
 
-## The website's home page :
+### The website's home page :
 
 #### You are able to browse the website swiftly and check out the products
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
 
 
-## Details of the product  :
+### Details of the product  :
 
 #### The customer is able to examine the details of the desired product , and contact crafter for additional info .
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
 
 
-## A Look into Cart  : 
+### A Look into Cart  : 
 
 #### After deciding to purchase  the product add it to the cart
  
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
 
-## The order's confirmation process  :
+### The order's confirmation process  :
 
 
 #### To continue with the process the customer shall add their personal details and select their desired payment method
@@ -137,7 +137,7 @@ This principle is useful for catering  to different customer needs , by offering
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
 
 
-## Order Confirmed successfully :
+### Order Confirmed successfully :
 
 
 #### The order has been placed successfully   
