@@ -18,14 +18,22 @@ the target audience of this website are the people who have a passion for making
 ## USER INTERFACE OVERVIEW
 ### An overview of the website's icons and components
 
-1. search engine : Customer's can search a certain product they are looking for
-2. image search : to make it easier to find a product, the customer can put a picture of a product they are looking for , the website will scan the image and filter to either show the customer the product or a similar product to the desired one if unavailable.
-3. profile : Holds the customer's personal information    and their activities across the website.
-4. About Us : the page talks about the website's purpose , what it does , and the creators of it.
-5. Location & Language : The customer selects their country and region ,and their preferred language for browsing the website.
-6. Help : this option is help customers when they have an issue and hopefully resolve it .
-7. wishlist : customers can add product they are interested in to the wishlist.
-8. Cart : Customers add products they want to purchase to the cart.
+1.  search engine : Customer's can search a certain product they are looking for.
+
+2.  image search : to make it easier to find a product, the customer can put a picture of a product they are looking for , the website will scan the 
+    image and filter to either show the customer the product or a similar product to the desired one if unavailable.
+
+3.  profile : Holds the customer's personal information    and their activities across the website.
+
+4.  About Us : the page talks about the website's purpose , what it does , and the creators of it.
+
+5.  Location & Language : The customer selects their country and region ,and their preferred language for browsing the website.
+
+6.  Help : this option is help customers when they have an issue and hopefully resolve it.
+
+7.  wishlist : customers can add product they are interested in to the wishlist.
+
+8.  Cart : Customers add products they want to purchase to the cart.
 
       
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/DDDDDDDD.PNG)
