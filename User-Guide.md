@@ -142,16 +142,16 @@ the target audience of this website are the people who have a passion for making
 
 * What types of handmade crafts do you sell?
 
- Answer :  We sell a variety of different kinds like: accessories, decorations , arts, clothes , gifts, toys and even the craft supplies.
+   Answer :  We sell a variety of different kinds like: accessories, decorations , arts, clothes , gifts, toys and even the craft supplies.
 * Do you accept custom orders?
 
- Answer : It depends on the crafter some do others don't , you can always contact the crafter to ask them about any requests.   
+   Answer : It depends on the crafter some do others don't , you can always contact the crafter to ask them about any requests.   
 * How do I place an order?
 
- Answer : You can check out the "user guide" page for a detailed how to make a purchase description.
+   Answer : You can check out the "user guide" page for a detailed how to make a purchase description.
 * What payment methods do you accept?
 
- Answer : we accept the following methods: cash , online payment and credit cards/debit cards.
+   Answer : we accept the following methods: cash , online payment and credit cards/debit cards.
 
 
 ## TIPS AND BEST PRACTICIES
