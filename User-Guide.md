@@ -25,13 +25,13 @@ the target audience of this website are the people who have a passion for making
 
 3.  profile : Holds the customer's personal information    and their activities across the website.
 
-4.  About Us : the page talks about the website's purpose , what it does , and the creators of it.
+4.  About Us : The page talks about the website's purpose , what it does , and the creators of it.
 
 5.  Location & Language : The customer selects their country and region ,and their preferred language for browsing the website.
 
-6.  Help : this option is help customers when they have an issue and hopefully resolve it.
+6.  Help : This option is help customers when they have an issue and hopefully resolve it.
 
-7.  wishlist : customers can add product they are interested in to the wishlist.
+7.  Wishlist : Customers can add product they are interested in to the wishlist.
 
 8.  Cart : Customers add products they want to purchase to the cart.
 
