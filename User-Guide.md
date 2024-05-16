@@ -182,3 +182,18 @@ the target audience of this website are the people who have a passion for making
 * Payment Processing Security: Use a reputable payment gateway for secure payment transactions.
 * Regular Updates: Keep your website software and plugins updated with the latest security patches to address vulnerabilities.
 
+## SUPPORT AND CONTACT INFORMATION
+
+### Contact details for customer support
+
+* Help page : this page is dedicated to outlines the customer's support options, operating hours, and response times.
+* Live Chat Support : For a more immediate response.
+* Provide multiple contact options: This could include an email address, phone number.
+
+ 
+### Links to online resources, forums, or community support
+
+* Social Media Engagement: Actively engage with your audience on social media platforms. 
+* Gather Feedback: Implementing a feedback mechanism on the website or through customer support channels to gather user feedback on features.
+
+
