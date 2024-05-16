@@ -128,3 +128,5 @@ the target audience of this website are the people who have a passion for making
 
 ## TROUBLESHOOTING
 
+### Common issues and solutions
+### Frequently asked questions
