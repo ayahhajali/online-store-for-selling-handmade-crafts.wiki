@@ -198,3 +198,6 @@ the target audience of this website are the people who have a passion for making
 
 
 ## GLOSSARY
+
+### The definitions of key terms and acronyms
+
