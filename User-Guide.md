@@ -56,4 +56,6 @@ the target audience of this website are the people who have a passion for making
 
 4. the website's team will contact you if they have approved your request  or not.
 
+## FEATURES & FUNCTIONALITY
+
  
