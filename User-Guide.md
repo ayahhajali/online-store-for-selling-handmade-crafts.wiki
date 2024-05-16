@@ -158,5 +158,13 @@ the target audience of this website are the people who have a passion for making
 
 
 ## TIPS AND BEST PRACTICIES
-### Suggestions for efficient use of the software
-### Best practices to enhance user experience
+
+### Suggestions for efficient use of the software and the Best practices to enhance user experience
+
+* Customer Reviews: Encourage customers to leave reviews and respond to both positive and negative feedback in a professional manner.
+* Regular Backups: Ensure that the website software offers regular backups of your data to prevent loss of important information.
+* Messaging System: Utilize the built-in messaging system within the software to communicate directly with customers regarding orders, inquiries, or 
+  product information.
+
+
+
