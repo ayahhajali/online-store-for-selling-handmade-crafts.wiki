@@ -159,7 +159,7 @@ the target audience of this website are the people who have a passion for making
 
 ## TIPS AND BEST PRACTICIES
 
-### Suggestions for efficient use of the software and the Best practices to enhance user experience
+### Suggestions for efficient use of the software & best practices to enhance user experience
 
 * Customer Reviews: Encourage customers to leave reviews and respond to both positive and negative feedback in a professional manner.
 * Regular Backups: Ensure that the website software offers regular backups of your data to prevent loss of important information.
@@ -170,3 +170,14 @@ the target audience of this website are the people who have a passion for making
 
 ## USER PERMISSIONS AND SECURITY
 
+### Information on user roles and permissions
+
+* Customer: This is the most basic role with permissions to browse products, add items to cart, purchase products, manage account details, and track order history.
+* Crafter : This role allows the crafters to create a shop profile, add and manage product listings, set prices and inventory, process orders, communicate with customers, and view shop performance reports.
+* Website Administrator: This role has full access to the website's backend functionalities. They can manage user accounts (create, edit, delete), modify website settings, install plugins or integrations, access overall website analytics, and perform website backups.
+
+### Guidance on security features and settings
+ 
+* Secure Login: Enforce strong password requirements
+* Payment Processing Security: Use a reputable payment gateway for secure payment transactions.
+* Regular Updates: Keep your website software and plugins updated with the latest security patches to address vulnerabilities.
