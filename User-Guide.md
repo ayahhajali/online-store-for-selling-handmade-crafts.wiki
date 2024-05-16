@@ -107,23 +107,23 @@ the target audience of this website are the people who have a passion for making
 
 #### For The Crafter
 
-##### Account Information: Name, email address, password, optional bio.
-##### Product Information: Product title, description, materials used, price, quantity, high-quality photos from different angles.
-##### Shipping Information: Shipping methods offered, costs, processing time.
+##### *  Account Information: Name, email address, password, optional bio.
+##### * Product Information: Product title, description, materials used, price, quantity, high-quality photos from different angles.
+##### * Shipping Information: Shipping methods offered, costs, processing time.
 
 #### For The Customer
 
-##### Account Information: Name, email address, password, shipping address.
-##### Order Information: Selecting products, choosing variations (size, color), adding to cart.
-##### Optional: Reviews and ratings for purchased products.
+##### * Account Information: Name, email address, password, shipping address.
+##### * Order Information: Selecting products, choosing variations (size, color), adding to cart.
+##### * Optional: Reviews and ratings for purchased products.
 
 
 ### Details on exporting data
 
-##### Order History: Users (both customers and crafters) should be able to access and download their order history. 
-##### Shop Reports for crafters : crafters might benefit from exporting sales reports in formats like PDF.
-##### Product Data: Exporting a complete list of products with details like title, and  description.
-##### Sales Data: Exporting comprehensive sales data can provide valuable insights into website performance and customer behavior.
+##### * Order History: Users (both customers and crafters) should be able to access and download their order history. 
+##### * Shop Reports for crafters : crafters might benefit from exporting sales reports in formats like PDF.
+##### * Product Data: Exporting a complete list of products with details like title, and  description.
+##### * Sales Data: Exporting comprehensive sales data can provide valuable insights into website performance and customer behavior.
 
 
 ## TROUBLESHOOTING
