@@ -181,3 +181,4 @@ the target audience of this website are the people who have a passion for making
 * Secure Login: Enforce strong password requirements
 * Payment Processing Security: Use a reputable payment gateway for secure payment transactions.
 * Regular Updates: Keep your website software and plugins updated with the latest security patches to address vulnerabilities.
+
