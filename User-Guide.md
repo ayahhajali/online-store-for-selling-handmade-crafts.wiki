@@ -99,3 +99,6 @@ the target audience of this website are the people who have a passion for making
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
+
+
+## DATA INPUT AND OUTPUT
