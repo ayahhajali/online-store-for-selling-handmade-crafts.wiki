@@ -16,3 +16,6 @@ as for the crafters it makes the processes for making a page for displaying thei
 the target audience of this website are the people who have a passion for making handmade crafts , and different people whom are interested in purchasing those crafts . 
 
 ## USER INTERFACE OVERVIEW
+### An overview of the website's icons and components
+ 
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/DDDDDDDD.PNG)
