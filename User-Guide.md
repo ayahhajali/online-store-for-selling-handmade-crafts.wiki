@@ -148,3 +148,8 @@ the target audience of this website are the people who have a passion for making
 #### Answer : You can check out the "user guide" page for a detailed how to make a purchase description.
 #### What payment methods do you accept?
 #### Answer : we accept the following methods: cash , online payment and credit cards/debit cards.
+
+
+## TIPS AND BEST PRACTICIES
+### Suggestions for efficient use of the software
+### Best practices to enhance user experience
