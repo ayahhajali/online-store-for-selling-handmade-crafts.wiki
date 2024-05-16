@@ -197,3 +197,4 @@ the target audience of this website are the people who have a passion for making
 * Gather Feedback: Implementing a feedback mechanism on the website or through customer support channels to gather user feedback on features.
 
 
+## GLOSSARY
