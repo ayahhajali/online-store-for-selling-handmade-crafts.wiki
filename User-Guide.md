@@ -131,13 +131,11 @@ the target audience of this website are the people who have a passion for making
 ### Common issues and solutions
 
 #### 1.  Poor Quality Product Photos
-         solution: The customer can report the problem so that the website can contact the crafter to fix the issue.
-
+       ####  solution: The customer can report the problem so that the website can contact the crafter to fix the issue.
 #### 2.  Lack of Detailed Product Descriptions 
-         solution: The customer has the option to contact the crafter for more information about the details. 
-
+       ####  solution: The customer has the option to contact the crafter for more information about the details. 
 #### 3.  High Shipping Costs
-         solution: The website shall offer transparent shipping costs and explore options
+       ####  solution: The website shall offer transparent shipping costs and explore options
 
 
 ### Frequently asked questions
