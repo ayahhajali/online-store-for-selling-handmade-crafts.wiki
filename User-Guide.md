@@ -200,12 +200,12 @@ the target audience of this website are the people who have a passion for making
 ## GLOSSARY
 
 ### The definitions of key terms and acronyms
-1.  search engine : Customer's can search a certain product they are looking for.
+1.  search icon  : Customer's can search a certain product they are looking for.
 
-2.  image search : to make it easier to find a product, the customer can put a picture of a product they are looking for , the website will scan the 
+2.  image icon : to make it easier to find a product, the customer can put a picture of a product they are looking for , the website will scan the 
     image and filter to either show the customer the product or a similar product to the desired one if unavailable.
 
-3.  profile : Holds the customer's personal information    and their activities across the website.
+3.  profile icon : Holds the customer's personal information    and their activities across the website.
 
 4.  About Us : The page talks about the website's purpose , what it does , and the creators of it.
 
@@ -213,7 +213,7 @@ the target audience of this website are the people who have a passion for making
 
 6.  Help : This option is help customers when they have an issue and hopefully resolve it.
 
-7.  Wishlist : Customers can add product they are interested in to the wishlist.
+7.  heart icon : its the Wishlist ,customers can add product they are interested in to the wishlist.
 
-8.  Cart : Customers add products they want to purchase to the cart.
+8.  Cart icon : its the cart, Customers add products they want to purchase to the cart.
 
