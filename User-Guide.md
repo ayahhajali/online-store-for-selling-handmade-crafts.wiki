@@ -168,3 +168,5 @@ the target audience of this website are the people who have a passion for making
 
 
 
+## USER PERMISSIONS AND SECURITY
+
