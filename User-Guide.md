@@ -42,6 +42,18 @@ the target audience of this website are the people who have a passion for making
 
 1. select the "Get Started As a Crafter" option.
 
+
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/new.PNG)
 
 2. Enter your details. 
+
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CRAFTER.PNG)
+
+
+3. press the "Submit" button to finalize the process.
+
+
+4. the website's team will contact you if they have approved your request  or not.
+
+ 
