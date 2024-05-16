@@ -37,3 +37,11 @@ the target audience of this website are the people who have a passion for making
 
       
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/DDDDDDDD.PNG)
+
+### How to register as a crafter
+
+1. select the "Get Started As a Crafter" option.
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/new.PNG)
+
+2. Enter your details. 
