@@ -107,7 +107,7 @@ the target audience of this website are the people who have a passion for making
 
 #### For The Crafter
 
-* Account Information: Name, email address, password, optional bio.
+* Account Information: Name, email address, password.
 * Product Information: Product title, description, materials used, price, quantity, high-quality photos from different angles.
 * Shipping Information: Shipping methods offered, costs, processing time.
 
