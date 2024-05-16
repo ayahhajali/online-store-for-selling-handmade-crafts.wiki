@@ -147,4 +147,4 @@ the target audience of this website are the people who have a passion for making
 #### How do I place an order?
 #### Answer : You can check out the "user guide" page for a detailed how to make a purchase description.
 #### What payment methods do you accept?
-#### Answer : we accept the following methods: cash , online payment , 
+#### Answer : we accept the following methods: cash , online payment and credit cards/debit cards.
