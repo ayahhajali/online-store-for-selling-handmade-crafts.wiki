@@ -36,7 +36,7 @@ The purpose of this website  is to help people with small businesses to share th
 ## DESIGN PATTERNS AND PRINCIBLES
 
 ### DESIGN PATTERNS  :
-![]()
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/b514f8335b44cbd9fbca15aa3ea58b42f6385b41/Screenshot%202024-05-18%20161151.png)
 
 * Observer Pattern: 
 This pattern is used for sending notifications to customers about order updates, new product releases, or promotions.
