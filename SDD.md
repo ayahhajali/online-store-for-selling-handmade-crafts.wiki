@@ -65,7 +65,7 @@ The principle is used for designing the website for easy additions , New product
 This principle is useful for catering  to different customer needs , by offering simplified views for quick purchases and detailed information for those who want to learn more about your craft.
 
 ## DATA DESIGN
-data base schema:
+### data base schema:
 
 ## USER INTERFACE
 
