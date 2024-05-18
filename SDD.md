@@ -36,6 +36,7 @@ The purpose of this website  is to help people with small businesses to share th
 ## DESIGN PATTERNS AND PRINCIBLES
 
 ### DESIGN PATTERNS  :
+![]()
 
 * Observer Pattern: 
 This pattern is used for sending notifications to customers about order updates, new product releases, or promotions.
