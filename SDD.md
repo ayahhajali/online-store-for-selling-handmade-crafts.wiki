@@ -66,10 +66,10 @@ The principle is used for designing the website for easy additions , New product
 This principle is useful for catering  to different customer needs , by offering simplified views for quick purchases and detailed information for those who want to learn more about your craft.
 
 ## DATA DESIGN
-### data base schema:
+### Data base schema:
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/b514f8335b44cbd9fbca15aa3ea58b42f6385b41/Screenshot%202024-05-18%20161151.png)
-### data flow diagram:
+### Data flow diagram:
 
 ## USER INTERFACE
 
