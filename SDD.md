@@ -11,8 +11,13 @@ The purpose of this website  is to help people with small businesses to share th
 ## SYSTEM ARCHITECTURE
 
 
+
 #### COMPONENETS:
-![](https://raw.githubusercontent.com/ayahhajali/online-store-for-selling-handmade-crafts/278e8229e0e75be92b72e7fc7129be482fb225d8/Screenshot%202024-05-18%20191038.png)
+#### CLASS DIAGRAM
+
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
+
+
 
 
 
@@ -22,13 +27,14 @@ The purpose of this website  is to help people with small businesses to share th
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
 
-
-
-
 #### OVERVIEW
-#### CLASS DIAGRAM
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
+![](https://raw.githubusercontent.com/ayahhajali/online-store-for-selling-handmade-crafts/278e8229e0e75be92b72e7fc7129be482fb225d8/Screenshot%202024-05-18%20191038.png)
+
+
+
+
+
 
 
 
