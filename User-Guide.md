@@ -72,7 +72,7 @@ the target audience of this website are the people who have a passion for making
 
 #### 2. The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/202.PNG)
 
 
 ### A Look into Cart  : 
