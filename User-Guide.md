@@ -185,7 +185,7 @@ the target audience of this website are the people who have a passion for making
 
 ### Contact details for customer support
 
-![mailto:](202110782@students.asu.edu.jo)
+[mailto:](202110782@students.asu.edu.jo)
  
 ### Links to online resources, forums, or community support
 
