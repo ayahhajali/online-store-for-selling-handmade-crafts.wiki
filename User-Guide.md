@@ -71,14 +71,14 @@ the target audience of this website are the people who have a passion for making
 
 ### Details of the product  :
 
-#### The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
+#### 1. The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
 
 
 ### A Look into Cart  : 
 
-#### After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
+#### 2. After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
  
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
@@ -86,7 +86,7 @@ the target audience of this website are the people who have a passion for making
 ### The order's confirmation process  :
 
 
-#### To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
+#### 3. To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
@@ -95,7 +95,7 @@ the target audience of this website are the people who have a passion for making
 ### Order Confirmed  :
 
 
-#### The order has been placed successfully  , the customer can go back to the home page by clicking "return to home page " button.
+#### 4. The order has been placed successfully  , the customer can go back to the home page by clicking "return to home page " button.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
@@ -199,21 +199,4 @@ the target audience of this website are the people who have a passion for making
 
 ## GLOSSARY
 
-### The definitions of key terms and acronyms
-1.  search icon  : Customer's can search a certain product they are looking for.
-
-2.  image icon : to make it easier to find a product, the customer can put a picture of a product they are looking for , the website will scan the 
-    image and filter to either show the customer the product or a similar product to the desired one if unavailable.
-
-3.  profile icon : Holds the customer's personal information    and their activities across the website.
-
-4.  About Us : The page talks about the website's purpose , what it does , and the creators of it.
-
-5.  Location & Language : The customer selects their country and region ,and their preferred language for browsing the website.
-
-6.  Help : This option is help customers when they have an issue and hopefully resolve it.
-
-7.  heart icon : its the Wishlist ,customers can add product they are interested in to the wishlist.
-
-8.  Cart icon : its the cart, Customers add products they want to purchase to the cart.
-
+### There are none
