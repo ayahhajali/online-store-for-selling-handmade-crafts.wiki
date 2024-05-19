@@ -88,7 +88,7 @@ the target audience of this website are the people who have a passion for making
 #### 4. To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
 
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/newcomfirmation.PNG)
 
 
 ### Order Confirmed  :
