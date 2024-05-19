@@ -60,7 +60,7 @@ the target audience of this website are the people who have a passion for making
 
 #### 4. the website's team will contact you if they have approved your request  or not.
 
-### How to make an order
+## How to make an order
 ### The website's home page :
 
 #### The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
