@@ -105,22 +105,19 @@ This principle is useful for catering  to different customer needs , by offering
 
 ## DEPENDENCIES
 
-### External libraries 
+### External libraries  &  Services
 
 *   shipping & returns
 
 
      Consider flat-rate shipping for smaller crafts.
      use eco-friendly shipping options.
-*  order processing 
+
+*  order management
 
 
      Integrating with craft management apps.
-*  search & filtering
 
-
-     Search Functionality 
-     Focus on filtering by material, technique, or customization options
 *  payment processing
 
 
@@ -128,15 +125,7 @@ This principle is useful for catering  to different customer needs , by offering
      prevention  measures. 
     
   
-### Services
 
-* Customer Service & Communication Services:   
-     Live chat support , order tracking and communication.
 
-* Community & Brand-Building Services:   
-      About Us page ,  Customer reviews.
-
-* Product & Presentation Services:   
-      High-quality product listings.
 
 
