@@ -63,7 +63,7 @@ the target audience of this website are the people who have a passion for making
 ## How to make an order
 ### The website's home page :
 
-#### The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
+#### 1. The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
@@ -71,14 +71,14 @@ the target audience of this website are the people who have a passion for making
 
 ### Details of the product  :
 
-#### 1. The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
+#### 2. The customer is able to examine the details of the desired product , and contact crafter for additional info ,if they decide to purchase the product they can add it the cart, and if their interested they can add it to the wish-list.
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/NECK.PNG)
 
 
 ### A Look into Cart  : 
 
-#### 2. After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
+#### 3. After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
  
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
@@ -86,7 +86,7 @@ the target audience of this website are the people who have a passion for making
 ### The order's confirmation process  :
 
 
-#### 3. To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
+#### 4. To continue with the process the customer shall add their personal details and select their desired payment method , then click the "Place Order" button
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
@@ -95,7 +95,7 @@ the target audience of this website are the people who have a passion for making
 ### Order Confirmed  :
 
 
-#### 4. The order has been placed successfully  , the customer can go back to the home page by clicking "return to home page " button.
+#### 5. The order has been placed successfully  , the customer can go back to the home page by clicking "return to home page " button.
 
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
