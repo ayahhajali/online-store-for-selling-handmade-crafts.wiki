@@ -66,7 +66,7 @@ the target audience of this website are the people who have a passion for making
 #### 1. The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
 
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
+[![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/new101.PNG)
 
 
 ### Details of the product  :
