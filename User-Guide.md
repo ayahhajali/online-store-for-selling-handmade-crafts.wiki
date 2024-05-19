@@ -186,11 +186,7 @@ the target audience of this website are the people who have a passion for making
 ### Contact details for customer support
 
 [202110782@students.asu.edu.jo](mailto:202110782@students.asu.edu.jo)
- 
-### Links to online resources, forums, or community support
-
-* Social Media Engagement: Actively engage with your audience on social media platforms. 
-* Gather Feedback: Implementing a feedback mechanism on the website or through customer support channels to gather user feedback on features.
+[202111057@students.asu.edu.jo](mailto:202111057@students.asu.edu.jo)
 
 
 ## GLOSSARY
