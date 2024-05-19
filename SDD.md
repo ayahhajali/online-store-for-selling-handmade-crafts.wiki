@@ -12,7 +12,7 @@ The purpose of this website  is to help people with small businesses to share th
 
 
 
-#### COMPONENETS:
+#### COMPONENETS
 #### CLASS DIAGRAM
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/classs.PNG)
