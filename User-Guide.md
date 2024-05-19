@@ -79,7 +79,7 @@ the target audience of this website are the people who have a passion for making
 
 #### 3. After deciding to purchase  the product add it to the cart then procced to click the "Checkout" button.
  
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/newcart.PNG)
 
 
 ### The order's confirmation process  :
