@@ -185,10 +185,7 @@ the target audience of this website are the people who have a passion for making
 
 ### Contact details for customer support
 
-* Help page : this page is dedicated to outlines the customer's support options, operating hours, and response times.
-* Live Chat Support : For a more immediate response.
-* Provide multiple contact options: This could include an email address, phone number.
-
+![mailto:](202110782@students.asu.edu.jo)
  
 ### Links to online resources, forums, or community support
 
