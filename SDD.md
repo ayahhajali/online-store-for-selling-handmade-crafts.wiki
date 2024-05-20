@@ -78,25 +78,25 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### WIREFRAME 
 
-### The website's home page :
+#### The website's home page :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
 
-### Crafter registration :
+####  Crafter registration :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CRAFTER.PNG)
 
 
-### A look into the cart :
+####  A look into the cart :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
-### Order Confirmation :
+####  Order Confirmation :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
 
 
-### Order Confirmed :
+####  Order Confirmed :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
 
