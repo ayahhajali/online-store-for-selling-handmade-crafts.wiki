@@ -4,7 +4,7 @@
 
 #### OVERVIEW
 
-this website  is made to benefit both customers and crafters by lending them a platform to explore ideas , the website shares many components to make it unchallenging for both the customers and crafters, as for the customers the website's search engine and search image engine makes it easier for them to find what they are looking for , and browsing the website after making an account swift, for crafters the process of displaying crafts and starting a page is easy as well.      
+this website  is made to benefit both customers and crafters by lending them a platform to explore ideas , the website shares many components to make it unchallenging for both the customers and crafters, as for the customers the website's search engine and search image engine makes it easier for them to find what they are looking for , and browsing the website after making an account swift, for crafters the process of displaying crafts and starting a page is easy as well, so the user guide is  created  to help them all to use the website.      
 
 #### PURPOSE
 
@@ -13,7 +13,7 @@ as for the crafters it makes the processes for making a page for displaying thei
 
 #### TARGET AUDIENCE 
 
-the target audience of this website are the people who have a passion for making handmade crafts , and different people whom are interested in purchasing those crafts . 
+the target audience for the website are the people who have a passion for making handmade crafts , and different people whom are interested in purchasing those crafts , so to make the process easier for them the user guide will help them to use the website more efficiently.
 
 ## USER INTERFACE OVERVIEW
 ### An overview of the website's icons and components
