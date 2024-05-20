@@ -82,13 +82,23 @@ This principle is useful for catering  to different customer needs , by offering
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
 
-### Crafter registration
+### Crafter registration :
 
-### A look into the cart
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CRAFTER.PNG)
 
-### Order Confirmation
 
-## Order Confirmed
+### A look into the cart :
+
+![]()
+
+### Order Confirmation :
+
+![]()
+
+
+## Order Confirmed :
+
+![]()
 
 #### 1.  The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
 
