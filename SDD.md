@@ -89,7 +89,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### A look into the cart :
 
-![]()
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CART.PNG)
 
 ### Order Confirmation :
 
