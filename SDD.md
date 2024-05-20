@@ -98,7 +98,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### Order Confirmed :
 
-![]()
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMED.PNG)
 
 #### 1.  The customer is  able to browse the website swiftly and check out the products ,search for products too , and  if they are interested in a product they can just click on it to view it's details.
 
