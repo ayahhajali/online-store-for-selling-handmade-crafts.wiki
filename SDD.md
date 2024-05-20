@@ -79,6 +79,10 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### WIREFRAME 
 
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/PROCCESS.PNG)
+
+### For A More Detailed Representation:
+
 #### The website's home page :
 
 ![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/HOME.PNG)
