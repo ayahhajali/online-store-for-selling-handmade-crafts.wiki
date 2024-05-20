@@ -93,7 +93,7 @@ This principle is useful for catering  to different customer needs , by offering
 
 ### Order Confirmation :
 
-![]()
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/CONFIRMATION.PNG)
 
 
 ### Order Confirmed :
