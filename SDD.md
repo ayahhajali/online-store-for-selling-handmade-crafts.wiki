@@ -2,11 +2,13 @@
 
 ### PURPOSE
 
-The purpose of this document is to build an online system so that people can  share their handmade crafts and sell them to customers, and for customers to easily access it without any trouble.
+The purpose of this document is to design the base for an online system so that people can  share their handmade crafts and sell them to customers, and for customers to easily access it without any trouble.
 
 ### SCOPE
 
-The purpose of this website  is to help people with small businesses to share their products and ideas and to create a convenient and easy-to-use platform for users who are interested in these products. 
+The purpose of this SDD document  is to help people with understanding of the website's design   , in which it will include many parts of the details of the system, each system component’s interaction with other components and external systems
+
+
 
 ## SYSTEM ARCHITECTURE
 
