@@ -24,7 +24,7 @@ The purpose of this SDD document  is to help people with understanding of the we
 #### SEQUENCE DIAGRAM
   sequence diagram for placing an order
 
-![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/sequencee3.PNG)
+![](https://github.com/ayahhajali/online-store-for-selling-handmade-crafts/blob/main/newseq.PNG)
 
 
 #### COMPONENETS
